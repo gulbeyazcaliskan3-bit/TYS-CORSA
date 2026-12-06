@@ -1,0 +1,8 @@
+{
+  "name": "TYS Corsa",
+  "description": "Yüksek detaylı 3B otoyol trafik yarışı — Garaj modifikasyonu, çoklu sürüş modları ve dinamik hava koşulları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
